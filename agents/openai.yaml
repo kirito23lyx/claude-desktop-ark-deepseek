@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude 桌面端接入方舟 DeepSeek"
+  short_description: "配置 Windows Claude Desktop 的 Code 接入火山方舟 DeepSeek，并验证模型、上下文和搜索"
+  default_prompt: "用 $claude-desktop-ark-deepseek 把 Claude Desktop 的 Code 接入火山方舟 DeepSeek，并验证连接。"
